@@ -214,3 +214,136 @@ CirBox5.addEventListener("click",()=>{
 // })
 
 
+
+
+//Toggle  MoVingCircle
+
+let BTN1=document.getElementsByClassName("Main6Container2Box1Circlle2")[0]
+
+let BTN2 =document.getElementsByClassName("Main6Container2Box1Circlle1")[0]
+
+BTN1.addEventListener("click",()=>
+{
+   console.log("now clicked")
+
+   document.getElementsByClassName("DetailBox2")[0].classList.toggle("displayNone")
+
+if(document.getElementsByClassName("DetailBox2")[0].classList[1]=="displayNone"){
+    document.getElementsByClassName("FullCirAndDetBox2 ")[0].style.width="120px"
+}
+else{
+      document.getElementsByClassName("FullCirAndDetBox2 ")[0].style.width="340px"
+
+}
+})
+
+BTN2.addEventListener("click",()=>
+{
+   console.log("now clicked 2")
+document.getElementsByClassName("DetailBox1 ")[0].classList.toggle("displayNone")
+})
+
+
+
+
+
+
+let leftSmallImgbtn=document.getElementsByClassName("Main6Container2Box2ContentArrowLeft")[1]
+let rightSmallImgbtn=document.getElementsByClassName("Main6Container2Box2ContentArrowRight")[0]
+
+leftSmallImgbtn.addEventListener("click",()=>{
+   console.log("Left click")
+    document.getElementsByClassName("Main6Container2Container1")[0].style.transform="translateX(0)"
+   document.getElementsByClassName("Main6Container2Container1")[0].style.transition="transform 500ms "
+   document.getElementsByClassName("Main6Container2Container1")[1].style.transform="translateX(0)"
+   document.getElementsByClassName("Main6Container2Container1")[1].style.transition="transform 500ms "
+})
+
+rightSmallImgbtn.addEventListener("click",()=>{
+   console.log("Right click")
+   document.getElementsByClassName("Main6Container2Container1")[0].style.transform="translateX(-494px)"
+   document.getElementsByClassName("Main6Container2Container1")[0].style.transition="transform 500ms "
+   document.getElementsByClassName("Main6Container2Container1")[1].style.transform="translateX(-494px)"
+   document.getElementsByClassName("Main6Container2Container1")[1].style.transition="transform 500ms "
+})
+
+let Left7=document.getElementsByClassName("Main7ArrowsLeft")[0]
+
+let Right7=document.getElementsByClassName("Main7ArrowsRight")[0]
+
+let All7Counts=document.getElementsByClassName("AllBoxesMain7")[0].querySelectorAll(".Main7Boxes")
+
+
+
+console.log(All7Counts.length)
+
+let index2=0
+
+Left7.addEventListener("click",()=>{
+   console.log("Left Click")
+
+if(index2==0){
+     All7Counts.forEach((ite)=>{
+ite.style.transform=`translateX(0)`
+ite.style.transition=` 500ms `
+})
+
+}
+
+
+
+
+
+  if(index2>=1 ){
+   index2--
+ All7Counts.forEach((ite)=>{
+ite.style.transform=`translateX(-${index2*100}%)`
+ite.style.transition=` 500ms `
+})
+}
+
+if(index2==0){
+   document.getElementsByClassName("Main7ArrowsDots1")[0].style.color="white"
+   document.getElementsByClassName("Main7ArrowsDots2")[0].style.color="rgba(255, 255, 255, 0.349)"
+   document.getElementsByClassName("Main7ArrowsDots3")[0].style.color="rgba(255, 255, 255, 0.349)"
+}
+if(index2==1){
+   document.getElementsByClassName("Main7ArrowsDots1")[0].style.color="rgba(255, 255, 255, 0.349)"
+   document.getElementsByClassName("Main7ArrowsDots2")[0].style.color="white"
+   document.getElementsByClassName("Main7ArrowsDots3")[0].style.color="rgba(255, 255, 255, 0.349)"
+}
+
+
+
+})
+
+Right7.addEventListener("click",()=>{
+   console.log("Right Click")
+  if(index2<=All7Counts.length-2){
+   index2++
+
+if(index2==1){
+   document.getElementsByClassName("Main7ArrowsDots1")[0].style.color="rgba(255, 255, 255, 0.349)"
+   document.getElementsByClassName("Main7ArrowsDots2")[0].style.color="white"
+   document.getElementsByClassName("Main7ArrowsDots3")[0].style.color="rgba(255, 255, 255, 0.349)"
+}
+if(index2==2){
+   document.getElementsByClassName("Main7ArrowsDots1")[0].style.color="rgba(255, 255, 255, 0.349)"
+   document.getElementsByClassName("Main7ArrowsDots2")[0].style.color="rgba(255, 255, 255, 0.349)"
+   document.getElementsByClassName("Main7ArrowsDots3")[0].style.color="white"
+}
+
+
+
+   All7Counts.forEach((ite)=>{
+ite.style.transform=`translateX(-${index2*100}%)`
+ite.style.transition=` 500ms `
+})
+
+
+
+
+
+   console.log(index2)
+  }
+})

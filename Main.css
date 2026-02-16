@@ -5,10 +5,14 @@
     grid-template-columns: repeat(1, auto);
     grid-template-rows: repeat(9, auto);
     /* justify-items: center; */
-        background-color: #F5F5F4;
+        background-color: white;
      
 overflow: hidden;
 
+}
+
+.Main1Cover{
+    background-color:#F5F5F4 ;
 }
 
 .Main1{
@@ -723,7 +727,7 @@ cursor: pointer;
 .Main2{
     width: 100%;
     height: auto;
-    /* background-color: red; */
+    background-color: white;
     display: grid;
     grid-template-columns:auto ;
     grid-template-rows:auto auto auto;
@@ -1546,7 +1550,7 @@ place-items: center;
 display: grid;
 grid-template-columns: auto;
 grid-template-rows: auto;
-/* background-color: red; */
+background-color: white;
 margin-bottom: 100px;
 overflow: hidden;
 }
@@ -1587,7 +1591,7 @@ font-weight: 700;
 .Main4{
     width: 110%;
     height: 110vh;
-    background-color: red;
+    background-color: white;
     background: url("./FreshCartFurniture/shop-the-look-img-big.jpg");
 
     background-size: 100% 100%;
@@ -2070,10 +2074,10 @@ gap: 15px;
 .Main5{
     height: 100vh;
 width: 80%;
-   background-color: red;
+   background-color: white;
    display: grid;
    grid-template-columns: repeat(1,auto);
-   grid-template-rows:150px 400px;
+   grid-template-rows:auto auto;
    margin: auto;
 }
 
@@ -2149,12 +2153,12 @@ height: 2px ;
 }
 
 .Main5Box2{
-    background-color: green;
+    /* background-color: green; */
     display: grid;
     grid-template-columns: repeat(5,18%);
     justify-content: space-between;
     height: 60%;
-
+margin-top: 60px;
 }
 
 .Main5Box2Box1Box1{
@@ -2270,6 +2274,8 @@ height: 2px ;
      /* background-color: pink; */
      display: grid;
      justify-content: center;
+          grid-template-columns: repeat(2,auto);
+
 }
 .Main5Box2Box1Box2Content{
     color: black;
@@ -2277,6 +2283,8 @@ height: 2px ;
      /* background-color: pink; */
      display: grid;
      justify-content: center;
+          grid-template-columns: repeat(2,auto);
+
 }
 .Main5Box2Box1Box3Content{
     color: black;
@@ -2284,12 +2292,15 @@ height: 2px ;
      /* background-color: pink; */
      display: grid;
      justify-content: center;
+          grid-template-columns: repeat(2,auto);
+
 }
 .Main5Box2Box1Box4Content{
     color: black;
      width: 150px;
      /* background-color: pink; */
      display: grid;
+     grid-template-columns: repeat(2,auto);
      justify-content: center;
 }
 .Main5Box2Box1Box5Content{
@@ -2298,6 +2309,526 @@ height: 2px ;
      /* background-color: pink; */
      display: grid;
      justify-content: center;
+          grid-template-columns: repeat(2,auto);
+
+}
+
+.Main5Box2Box1Box1ContentArrow{
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+    margin-left: 10px;
+    border: 1px solid black;
+    border-radius: 50%;
+    /* background-color: white; */
+    color: black;
+   font-size: 12px;
+   transform: translateX(0);
+    opacity: 0; 
+     transition: transform 100ms ease,
+      opacity 100ms ease;
+}
+
+.Main5Box2Box1Box1ContentData{
+    transform: translateX(0);
+transition:tranform 100ms ease ;
+}
+
+
+.Main5Box2Box1Box1ContentArrow:hover{
+    background-color: black;
+    color: white;
+}
+
+.Main5Box2Box1Box1:hover .Main5Box2Box1Box1ContentArrow{
+  transform: translateX(-10px);
+   transition: 100ms ;
+opacity: 1;
+}
+
+.Main5Box2Box1Box1:hover .Main5Box2Box1Box1ContentData{
+   transform: translateX(-10px);
+   
+
+}
+
+
+
+
+.Main5Box2Box1Box2:hover .Main5Box2Box1Box1ContentArrow{
+   transform: translateX(-10px);
+   transition: 100ms ;
+opacity: 1;
+}
+
+.Main5Box2Box1Box2:hover .Main5Box2Box1Box1ContentData{
+   transform: translateX(-10px);
+   transition: 100ms ;
+opacity: 1;
+}
+
+
+
+.Main5Box2Box1Box3:hover .Main5Box2Box1Box1ContentArrow{
+   transform: translateX(-10px);
+   transition: 100ms ;
+opacity: 1;
+}
+
+.Main5Box2Box1Box3:hover .Main5Box2Box1Box1ContentData{
+   transform: translateX(-10px);
+   transition: 100ms ;
+opacity: 1;
+}
+
+
+
+.Main5Box2Box1Box4:hover .Main5Box2Box1Box1ContentArrow{
+   transform: translateX(-10px);
+   transition: 100ms ;
+opacity: 1;
+}
+
+.Main5Box2Box1Box4:hover .Main5Box2Box1Box1ContentData{
+   transform: translateX(-10px);
+   transition: 100ms ;
+opacity: 1;
+}
+
+
+
+.Main5Box2Box1Box5:hover .Main5Box2Box1Box1ContentArrow{
+   transform: translateX(-10px);
+   transition: 100ms ;
+opacity: 1;
+}
+
+.Main5Box2Box1Box5:hover .Main5Box2Box1Box1ContentData{
+   transform: translateX(-10px);
+   transition: 100ms ;
+opacity: 1;
+}
+
+.Main6Cover{
+    width: 100%;
+    height: 100vh;
+    /* background-color: red; */
+    display: grid;
+    grid-template-columns: repeat(1,80%);
+    grid-template-rows: repeat(1,100%);
+    justify-content: center;
+       margin-bottom: 100px;
+       /* overflow: hidden; */
+
+}
+
+.Main6{
+    /* background-color: pink; */
+    grid-template-columns: auto;
+    display: grid;
+grid-template-columns: repeat(1,100%);
+grid-template-rows: 15% 85%;
+}
+
+
+.Main6Container1{
+    /* background-color: green; */
+    font-size: 32px;
+    line-height: 38px;
+    font-weight: 500;
+    color: rgb(33, 31, 28);
+}
+
+.Main6Container2{
+    /* background-color: gray; */
+ 
+   display: grid;
+   grid-template-columns: 50% 50%;
+
+}
+
+.Main6Container2Box1{
+    /* background-color: purple; */
+    background: url("./FreshCartFurniture/shop-room-1.jpg");
+    background-size: 100% 100%;
+    position: relative;
+    /* overflow: hidden; */
+}
+
+.Main6Container2Box2{
+   display: grid;
+grid-template-columns: repeat(1,65%);
+grid-template-rows: repeat(1,100%);
+/* overflow: hidden; */
+/* background-color: red; */
+justify-content: space-around;
+}
+
+.Main6Container2Box2Img{
+    background: url("./FreshCartFurniture/shop-room-1.jpg");
+    background-size:100% 100%;
+    background-repeat: no-repeat;
+    background-color: pink;
+
+}
+
+.Main6Container2Box2Content{
+    /* background-color: green; */
+    display: grid;
+    grid-template-columns: repeat(1,auto);
+    grid-template-rows: 20% 28% 30%;
+}
+
+
+
+
+.Main6Container2Box2ContentLine1{
+    /* background-color: red; */
+    display: grid;
+    grid-template-columns: repeat(2,auto);
+    align-items: center;
+  
+}
+
+.Main6Container2Box2ContentLine1Left{
+    /* background-color: purple; */
+  font-size: 14px;
+    line-height: 21px;
+    font-weight: 500;
+    color: rgb(97, 91, 81);
+}
+
+.Main6Container2Box2ContentLine1Right{
+    /* background-color: orange; */
+    display: grid;
+    grid-template-columns: repeat(2,auto);
+    justify-self: end;
+}
+
+.Main6Container2Box2ContentLine1RightRating{
+font-size: 16px;
+line-height: 24px;
+font-weight: 300;
+color: rgb(97, 91, 81);
+}
+
+.Main6Container2Box2ContentLine1RightStar{
+    color: #EAB308;
+}
+
+.Main6Container2Box2ContentLine2{
+    /* background-color: blue; */
+}
+
+
+
+
+
+
+.Main6Container2Box2ContentArrow{
+    /* background-color: pink; */
+    display: grid;
+    grid-template-columns: repeat(2,auto);
+}
+
+.Main6Container2Box2ContentArrowLeft{
+border: 1px solid  black;
+width:35px;
+height:35px;
+border-radius: 50%;
+display: grid;
+align-items: center;
+justify-content: center;
+font-size: 20px;
+justify-self: flex-end;
+margin-right: 5px;
+/* background-color: white; */
+}
+
+.Main6Container2Box2ContentArrowRight{
+    border: 1px solid  black;
+    width:35px;
+    height:35px;
+border-radius: 50%;
+display: grid;
+align-items: center;
+justify-content: center;
+font-size: 20px;
+margin-left: 5px;
+/* background-color: white; */
+}
+
+
+
+
+.Main6Container2Box1Circlle1{
+background-color:white ;
+width: 35px;
+height: 35px;
+border-radius: 50%;
+display: grid;
+align-items:center;
+justify-content:center;
+
+
+}
+
+
+
+.Main6Container2Box1Circlle1Cover{
+background-color: rgba(255, 255, 255, 0.212);
+width:35px;
+height:35px;
+display: grid;
+align-items: center;
+justify-content: center;
+
+border-radius:50%;
+animation: BroadBoreder linear 4s infinite  ;
+
+}
+
+@keyframes BroadBoreder {
+    0%{
+      width:65px;
+height:65px;
+    }
+    50%{
+   width:50px;
+height:50px;
+    }
+    100%{
+     width:65px;
+height:65px;
+    }
+}
+
+.CoverCoverCover1{
+    /* background-color: pink; */
+width: 70px;
+    height: 70px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+
+  
+}
+
+
+
+
+
+
+
+.Main6Container2Box1Circlle2{
+background-color:white ;
+width: 35px;
+height: 35px;
+border-radius: 50%;
+display: grid;
+align-items:center;
+justify-content:center;
+
+
+}
+
+/* .Main6Container2Box1Circlle2:hover{
+    background-color: black;
+    color: white;
+} */
+
+
+
+.Main6Container2Box1Circlle2Cover{
+background-color: rgba(255, 255, 255, 0.212);
+width:35px;
+height:35px;
+display: grid;
+align-items: center;
+justify-content: center;
+
+border-radius:50%;
+animation: BroadBoreder linear 4s infinite  ;
+
+}
+
+@keyframes BroadBoreder {
+    0%{
+      width:65px;
+height:65px;
+    }
+    50%{
+   width:50px;
+height:50px;
+    }
+    100%{
+     width:65px;
+height:65px;
+    }
+}
+
+.CoverCoverCover2{
+    /* background-color: green; */
+    width: 70px;
+    height: 70px;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.FullCirAndDetBox1{
+    width: 340px;
+    height: 100px;
+    /* background-color: red; */
+    display: grid;
+    grid-template-columns: repeat(2,auto);
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+        top: 230px;
+    left: 300px;
+}   
+
+
+
+.FullCirAndDetBox2{
+    width: 130px;
+    height: 100px;
+    /* background-color: red; */
+    display: grid;
+    grid-template-columns: repeat(2,auto);
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    top: 230px;
+    left:120px;
+}   
+
+.FullWidth{
+    width: 340px;
+}
+
+.DetailBox1{
+    width: 260px;
+    height: 80px;
+    background-color: white;
+    /* border: 1px solid black; */
+    position: absolute;
+    right: 21px;
+    display: grid;
+justify-content: center;
+    align-content: center;
+    grid-template-columns: 25% 65%;
+    grid-template-rows: 80%;
+}
+
+.DetailBox2{
+    width: 260px;
+    height: 80px;
+    background-color: white;
+    /* border: 1px solid black; */
+    position: absolute;
+    right: 21px;
+    display: grid;
+justify-content: center;
+    align-content: center;
+    grid-template-columns: 25% 65%;
+    grid-template-rows: 80%;
+}
+
+.DetailBox2Arrow{
+font-size: 20px;
+top: 40%;
+position: absolute;
+left: -13px;
+color: white;
+}
+
+.DetailBox2ImgBox{
+    /* background-color: red; */
+   background: url("./FreshCartFurniture/shop-room-1.jpg");
+   background-size: 100% 100%;
+
+}
+
+.DetailBox2Detail{
+    /* background-color: blue; */
+    display: grid;
+    grid-template-columns: repeat(1,auto);
+    padding-left: 10px;
+}
+
+.DetailBox2DetailLine1{
+    display: grid;
+/* background-color: red; */
+align-items: center;
+
+}
+
+.DetailBox2DetailLine2{
+display: grid;
+grid-template-columns: repeat(2,auto);
+/* background-color: blue; */
+align-items: center;
+
+}
+
+.DetailBox2DetailLine2Line1{
+
+}
+
+.DetailBox2DetailLine2Line2{
+
+}
+
+.displayNone{
+
+    display: none;
+}
+
+.Main6Container2Container1{
+     display: grid;
+    grid-template-columns: 100% ;
+    grid-template-rows: 60% 40%;
+    justify-content: space-around;
+    /* background-color: pink; */
+    /* animation: SliderSmallImg 3s infinite ; */
+    /* overflow: hidden; */
+
+}
+
+
+
+/* @keyframes SliderSmallImg {
+    0%{
+        transform: translateX(0);
+    }
+    50%{
+        transform: translateX(-100%);
+    }
+    100%{
+        transform: translateX(0);
+    }
+}  */
+
+
+
+.AllBoxes{
+    display: grid;
+    grid-template-columns: repeat(2,100%);
+    grid-template-rows: repeat(2,100%);
+overflow: hidden;
+    /* background-color: gray; */
+    gap: 100px;
+}
+
+.disabledLeft,.disabledRight{
+    opacity: 0.2;
 }
 
 
@@ -2315,3 +2846,167 @@ height: 2px ;
 
 
 
+.Main7Cover{
+    width: 100%;
+    height: 90vh;
+    background-color: #211F1C;
+    display: grid;
+
+   grid-template-columns: repeat(1,40%);
+   grid-template-rows: repeat(1,70%);
+   align-content: center;
+   justify-content: center;
+}
+
+.Main7{
+  
+    /* background-color: gray; */
+display: grid;
+grid-template-columns: repeat(1,auto);
+grid-template-rows: 70% 20% 10%;
+
+}
+
+.Main7Boxes{
+/* background-color: red; */
+display: grid;
+justify-items: center;
+/* animation: Ani3Box 15s infinite ; */
+
+}
+
+.Main7BoxesContent{
+font-size: 32px;
+line-height: 48px;
+color: white;
+font-weight: 300;
+text-align: center;
+}
+
+.Main7BoxesProfiles{
+display: grid;
+justify-items: center;
+grid-template-columns: 100px ;
+
+/* background-color: purple; */
+}
+
+.Main7BoxesProfilesImg{
+    width: 50px;
+    height: 50px;
+background: url("./FreshCartFurniture/avatar-13.jpg");
+background-size: 100% 100%;
+border-radius: 50%;
+}
+
+.Main7BoxesProfilesImg2{
+    width: 50px;
+    height: 50px;
+background: url("./FreshCartFurniture/avatar-14.jpg");
+background-size: 100% 100%;
+border-radius: 50%;
+}
+
+.Main7BoxesProfilesImg3{
+    width: 50px;
+    height: 50px;
+background: url("./FreshCartFurniture/avatar-15.jpg");
+background-size: 100% 100%;
+border-radius: 50%;
+}
+
+.Main7BoxesProfilesName{
+font-size: 16px;
+line-height: 16px;
+color: white;
+font-weight: 300;
+}
+
+.Main7Arrows{
+/* background-color: blue; */
+display: grid;
+grid-template-columns: auto auto auto;
+justify-content: center;
+gap: 30px;
+}
+
+.Main7ArrowsLeft{
+border: 1px solid white;
+color: white;
+width: 40px;
+height: 40px;
+display: grid;
+align-items: center;
+justify-content: center;
+border-radius: 50%;
+font-size: 20px;
+justify-content: center;
+align-items: center;
+/* background-color: pink; */
+}
+
+.Main7ArrowsDots{
+    display: grid;
+    grid-template-columns: repeat(3,auto);
+    justify-content: center;
+align-content: start;
+gap: 5px;
+/* background-color: red; */
+}
+
+.Main7ArrowsDots1{
+    color: white;
+}
+
+.Main7ArrowsDots2{
+    color: rgba(255, 255, 255, 0.349);
+
+}
+
+.Main7ArrowsDots3{
+    color: rgba(255, 255, 255, 0.349);
+
+}
+
+
+
+.Main7ArrowsRight{
+border: 1px solid white;
+
+color: white;
+width: 40px;
+height: 40px;
+display: grid;
+
+border-radius: 50%;
+font-size: 20px;
+justify-content: center;
+align-items: center;
+/* background-color: green; */
+}
+
+.AllBoxesMain7{
+    /* background-color: red; */
+display: grid;
+justify-items: center;
+grid-template-columns: repeat(3,100%);
+overflow: hidden;
+}
+
+/* @keyframes Ani3Box {
+    0%{
+        transform: translate(0);
+    }
+
+    50%{
+        transform: translateX(-100%);
+    }
+    
+     75%{
+        transform: translateX(-200%);
+    }
+
+     100%{
+        transform: translateX(0);
+    }
+} */
